@@ -1,4 +1,4 @@
-# Python Training
+# Complete Python
 
 Notes, notebooks and programs from a Python training that started in July 2022, organised by topic and extended to cover the language from the basics to concurrency, the changes in every release from 3.8 to 3.15, and a few complete projects.
 
@@ -9,8 +9,8 @@ Each topic folder has a README with a short explanation and a table of its progr
 Python 3.11 or newer is needed for the topic scripts and projects. The version-feature scripts need the version they demonstrate.
 
 ```
-git clone https://github.com/abhi1628/Python_Training.git
-cd Python_Training
+git clone https://github.com/abhi1628/Complete_python.git
+cd Complete_python
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt

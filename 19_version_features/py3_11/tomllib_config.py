@@ -4,7 +4,7 @@ import tomllib
 
 CONFIG = """
 [project]
-name = "python-training"
+name = "complete-python"
 version = "2.0.0"
 requires-python = ">=3.11"
 

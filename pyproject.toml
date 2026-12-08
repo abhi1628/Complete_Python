@@ -1,5 +1,5 @@
 [project]
-name = "python-training"
+name = "complete-python"
 version = "2.0.0"
 description = "Python from the basics to concurrency, with version-by-version feature notes and small projects."
 readme = "README.md"
