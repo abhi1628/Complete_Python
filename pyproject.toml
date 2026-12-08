@@ -1,0 +1,35 @@
+[project]
+name = "python-training"
+version = "2.0.0"
+description = "Python from the basics to concurrency, with version-by-version feature notes and small projects."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27", "numpy>=1.26", "ruff>=0.6"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests", "14_regex", "16_testing", "18_practice_problems", "projects"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["*.ipynb", "19_version_features"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = [
+    "B007",  # loop variable unused: some examples loop only for the side effect
+    "UP007", # Optional[X] is shown on purpose next to X | None
+    "UP045",
+    "E741",  # short names like l appear in tests
+    "B905",  # zip(strict=...) is covered in 19_version_features/py3_10, not forced everywhere
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["E501"]
+"02_strings/02_formatting.py" = ["UP030", "UP031", "UP032"]  # older styles shown on purpose
+"08_oop/01_classes_and_instances.py" = ["B009", "B010"]  # getattr/setattr demonstrated
