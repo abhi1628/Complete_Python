@@ -131,4 +131,4 @@ def test_user_agent_is_sent():
         return FakeResponse(b"")
 
     Fetcher(delay=0, opener=opener).get("http://x/")
-    assert seen["User-agent"].startswith("python-training-scraper")
+    assert seen["User-agent"].startswith("complete-python-scraper")

@@ -25,7 +25,7 @@ from pathlib import Path
 from urllib.parse import urljoin
 
 BASE_URL = "https://quotes.toscrape.com/"
-USER_AGENT = "python-training-scraper/1.0 (+https://github.com/abhi1628/Python_Training)"
+USER_AGENT = "complete-python-scraper/1.0 (+https://github.com/abhi1628/Complete_python)"
 
 
 @dataclass

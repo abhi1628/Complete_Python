@@ -161,7 +161,7 @@ async def download_all(
     backoff: float = 0.5,
 ) -> list[Result]:
     limits = httpx.Limits(max_connections=concurrency)
-    headers = {"User-Agent": "python-training-downloader/1.0"}
+    headers = {"User-Agent": "complete-python-downloader/1.0"}
     async with httpx.AsyncClient(timeout=timeout, limits=limits, headers=headers, transport=transport) as client:
         return await Downloader(client, out_dir, concurrency, retries, backoff).run(jobs)
 
